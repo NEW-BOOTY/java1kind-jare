@@ -1,0 +1,15 @@
+{
+  "slug": "jare",
+  "host": "jare.java1kind.xyz",
+  "url": "https://jare.java1kind.xyz/",
+  "worker": "j1k-jare",
+  "d1_name": "j1k-ai-bridge",
+  "d1_id": "58d33597-3961-4ebb-9952-b5b03ff490b4",
+  "dedicated_d1": false,
+  "table_prefix": "jare_",
+  "note": "Account D1 10-database limit already reached 2026-12-12; jare_-prefixed tables in shared program D1.",
+  "route_id": "f63469d482a14ffbadcbacde83f2dc63",
+  "pattern": "jare.java1kind.xyz/*",
+  "dns_id": "0e584047ec8b9f34c2948cbc1bc58bf3",
+  "dns_type": "AAAA"
+}
